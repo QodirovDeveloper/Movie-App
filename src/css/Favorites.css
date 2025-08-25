@@ -1,0 +1,104 @@
+.favorites {
+  width: 100%;
+  max-width: 1200px; /* katta ekranlar uchun kenglik */
+  margin: 0 auto;
+  box-sizing: border-box;
+  background-color: #141414;
+  border-radius: 10px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.favorites h2 {
+  margin-bottom: 2.5rem;
+  text-align: center;
+  color: #e50914; /* Netflix qizil */
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 5px rgba(229, 9, 20, 0.7);
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 5rem 2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  margin: 3rem auto;
+  max-width: 600px;
+  color: #b3b3b3;
+  /* font-size: 1.3rem; */
+  line-height: 1.6;
+  font-weight: 400;
+  box-shadow: 0 4px 30px rgba(229, 9, 20, 0.2);
+}
+
+.favorites-empty h2 {
+  margin-bottom: 1rem;
+  /* font-size: 2.2rem; */
+  color: #e50914;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* Filmlar grid */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Har bir film kartasi */
+.movies-grid > * {
+  background-color: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Hover effekti */
+.movies-grid > *:hover {
+  transform: scale(1.06);
+  /* box-shadow: 0 8px 25px rgba(229, 9, 20, 0.9); */
+}
+
+/* Surat o‘lchamlari */
+.movies-grid img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Surat hover */
+.movies-grid > *:hover img {
+  transform: scale(1.1);
+}
+
+/* Film sarlavhasi */
+.movie-title {
+  padding: 0.8rem 1rem;
+  color: #fff;
+  font-weight: 600;
+  /* font-size: 28px; */
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

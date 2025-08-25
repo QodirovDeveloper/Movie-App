@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #ffffff;
+  background-color: #141414;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary-color: #e50914;
+  /* Netflix qizil */
+  --text-muted: #b3b3b3;
+  --bg-dark: #141414;
+  --card-bg: #1a1a1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ff1e26;
+  /* text-decoration: underline; */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 0.5em 1.2em;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  /* background-color: var(--primary-color); */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  /* background-color: #b0060f; */
+}
+
+button:focus,
+button:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #141414;
+    background-color: #ffffff;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #141414;
+  }
+
+  a {
+    color: #e50914;
+  }
+
+  a:hover {
+    color: #b0060f;
+  }
+
+  button {
+    /* background-color: #e50914; */
+    color: #fff;
+  }
+
+  button:hover {
+    /* background-color: #b0060f; */
+  }
+}
